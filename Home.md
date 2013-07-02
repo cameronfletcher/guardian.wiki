@@ -1,1 +1,11 @@
-Welcome to the guardian wiki!
+An unobtrusive, lightweight, guard clause source code package: less than 200 lines of code.
+
+Should be used like this:
+
+    Guard.Against.Null(() => parameter);
+
+May be extended like this:
+
+    Guard.Against.NullOrEmpty(() => collection);
+
+Possibly the best tool for the job. Providing the job is simple.
