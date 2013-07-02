@@ -1,4 +1,4 @@
-An unobtrusive, lightweight, guard clause source code package: less than 200 lines of code.
+Guardian is an unobtrusive, lightweight, guard clause source code package: less than 200 lines of code.
 
 Should be used like this:
 
