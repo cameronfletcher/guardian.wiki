@@ -1,13 +1,13 @@
 ![Guardian](https://raw.github.com/cameronfletcher/guardian/master/assets/guardian_large.png)
 
-Guardian is an unobtrusive, lightweight, guard clause source code package: less than 300 lines of code. It is available on [NuGet](http://abc.com "How does it work?").
+Guardian is an unobtrusive, lightweight, guard clause source code package: less than 300 lines of code. It is available on [NuGet](http://www.nuget.org/packages?q=Author%3A%22%20%0AGuardian%20contributors%22 "Guardian packages on Nuget").
 
-Should be used like this ([more info](wiki/Standard%20Usage)):
+Should be used like this ([more info](wiki/How%20to%20Use "How to use")):
 
     Guard.Against.Null(() => parameter);
 
-May be extended like this ([more info](wiki/How%20to%20Extend)):
+May be extended like this ([more info](wiki/How%20to%20Extend "How to extend")):
 
-    Guard.Against.NullOrEmpty(() => collection);
+    Guard.Against.NullOrEmpty(() => parameter.Collection);
 
 Possibly the best tool for the job. Providing the job is simple.
