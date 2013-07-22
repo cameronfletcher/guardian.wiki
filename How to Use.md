@@ -11,6 +11,6 @@ Guardian is designed to prevent methods from being invoked with null arguments.
 
 In this example:
 
-- if the value of ```parameter``` is ```null``` an ```ArgumentNullException``` will be thrown with a ```ParamName``` property of ```"parameter"```.
+- if the value of ```parameter``` is ```null``` an ```ArgumentNullException``` will be thrown with a ```ParamName``` value of ```"parameter"```.
 <br />
-- if the value of ```parameter.Property``` is ```null``` an ```ArgumentException``` will be thrown with a ```ParamName``` property of ```"parameter.Property"```.
+- if the value of ```parameter.Property``` is ```null``` an ```ArgumentException``` will be thrown with a ```ParamName``` value of ```"parameter.Property"```.

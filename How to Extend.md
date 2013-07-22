@@ -1,4 +1,4 @@
-You can write extension methods on the Guard type. 
+You can write extension methods for the Guard type, like the example below. 
 
     public static void NullOrEmpty<T>(this Guard guard, Func<IEnumerable<T>> expression)
     {
@@ -14,7 +14,7 @@ In this example:
 
 - the parameter ```expression``` is checked by the default Guard clause to ensure that its value is not ```null```.
 <br />
-- if the value of the parameter ```expression``` is empty an ```ArgumentException``` will be thrown with a ```ParamName``` property of the parsed ```expression```.
+- if the enumerable value of the parameter ```expression``` is empty an ```ArgumentException``` will be thrown with a ```ParamName``` property of the parsed ```expression```.
 
 This extension method may be used like this:
 
