@@ -4,10 +4,14 @@ Guardian is an unobtrusive, lightweight, guard clause source code package: less 
 
 Should be used like this ([more info](wiki/How%20to%20Use "How to use")):
 
-    Guard.Against.Null(() => parameter);
+```csharp
+Guard.Against.Null(() => parameter);
+```
 
 May be extended like this ([more info](wiki/How%20to%20Extend "How to extend")):
 
-    Guard.Against.NullOrEmpty(() => parameter.Property);
+```csharp
+Guard.Against.NullOrEmpty(() => parameter.Property);
+```
 
 Possibly the best tool for the job. Providing the job is simple.
