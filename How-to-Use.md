@@ -13,6 +13,6 @@ public void MyMethod(Parameter parameter)
 
 In this example:
 
-- if the value of ```parameter``` is ```null``` an ```ArgumentNullException``` will be thrown with a ```ParamName``` value of ```"parameter"```.  
+- if the value of ```parameter``` is ```null``` an ```ArgumentNullException``` will be thrown with a ```ParamName``` value of ```parameter```.  
 
-- if the value of ```parameter.Property``` is ```null``` an ```ArgumentException``` will be thrown with a ```ParamName``` value of ```"parameter.Property"```.
+- if the value of ```parameter.Property``` is ```null``` an ```ArgumentException``` will be thrown with a ```ParamName``` value of ```parameter.Property```.
