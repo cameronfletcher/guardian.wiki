@@ -11,7 +11,7 @@ Guard.Against.Null(() => parameter);
 May be extended like this ([more info](wiki/How%20to%20Extend "How to extend")):
 
 ```csharp
-Guard.Against.NullOrEmpty(() => parameter.Property);
+Guard.Against.NullOrEmpty(() => parameter.Collection);
 ```
 
 Possibly the best tool for the job. Providing the job is simple.
