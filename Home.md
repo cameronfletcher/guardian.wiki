@@ -8,6 +8,6 @@ Should be used like this ([more info](wiki/How%20to%20Use "How to use")):
 
 May be extended like this ([more info](wiki/How%20to%20Extend "How to extend")):
 
-    Guard.Against.NullOrEmpty(() => parameter.Collection);
+    Guard.Against.NullOrEmpty(() => parameter.Property);
 
 Possibly the best tool for the job. Providing the job is simple.
